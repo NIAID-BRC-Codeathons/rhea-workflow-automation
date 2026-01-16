@@ -4,6 +4,8 @@ This is a project for the [2025 NIAID BRC AI Codeathon](https://www.bv-brc.org/b
 
 **Project page:** https://niaid-brc-codeathons.github.io/projects/rhea-workflow-automation/
 
+**Rhea Github:** https://github.com/chrisagrams/rhea
+
 ## Overview
 
 Extending the Rhea platform with MCP+RAG to enable automated workflow generation leveraging Galaxy and BV-BRC for infectious disease analysis.
